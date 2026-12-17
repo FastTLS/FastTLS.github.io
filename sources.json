@@ -3,25 +3,40 @@
     "page": "python/index.md",
     "repo": "fastls-ffi",
     "file": "python/README.md",
-    "baseline": "4d8b66b48fda97163edc51208f29948fb8add000",
-    "reviewed": "2026-11-22",
-    "documented_commit": "4d8b66b48fda97163edc51208f29948fb8add000"
+    "baseline": "a4f2055efa58369a107eaf48b4259ee9dc3c17b2",
+    "reviewed": "2026-12-17",
+    "documented_commit": "a4f2055efa58369a107eaf48b4259ee9dc3c17b2",
+    "release_source": "adb78478089545bd8012c46af51267a05ffbb865",
+    "release_versions": {
+      "python": "0.7.4",
+      "node": "0.16.4"
+    }
   },
   {
     "page": "python/install.md",
     "repo": "fastls-ffi",
     "file": "INSTALL.md",
-    "baseline": "4d8b66b48fda97163edc51208f29948fb8add000",
-    "reviewed": "2026-11-22",
-    "documented_commit": "4d8b66b48fda97163edc51208f29948fb8add000"
+    "baseline": "a4f2055efa58369a107eaf48b4259ee9dc3c17b2",
+    "reviewed": "2026-12-17",
+    "documented_commit": "a4f2055efa58369a107eaf48b4259ee9dc3c17b2",
+    "release_source": "adb78478089545bd8012c46af51267a05ffbb865",
+    "release_versions": {
+      "python": "0.7.4",
+      "node": "0.16.4"
+    }
   },
   {
     "page": "node/index.md",
     "repo": "fastls-ffi",
     "file": "node/README.md",
-    "baseline": "4d8b66b48fda97163edc51208f29948fb8add000",
-    "reviewed": "2026-11-22",
-    "documented_commit": "4d8b66b48fda97163edc51208f29948fb8add000"
+    "baseline": "a4f2055efa58369a107eaf48b4259ee9dc3c17b2",
+    "reviewed": "2026-12-17",
+    "documented_commit": "a4f2055efa58369a107eaf48b4259ee9dc3c17b2",
+    "release_source": "adb78478089545bd8012c46af51267a05ffbb865",
+    "release_versions": {
+      "python": "0.7.4",
+      "node": "0.16.4"
+    }
   },
   {
     "page": "fastls/profiles.md",
@@ -123,25 +138,31 @@
     "page": "ecosystem/fastls-fetch.md",
     "repo": "fastls-fetch",
     "file": "README.md",
-    "baseline": "4f75c49aa507ad453413ad26658d55ed1e2b2c98",
-    "reviewed": "2026-11-22",
-    "documented_commit": "4f75c49aa507ad453413ad26658d55ed1e2b2c98"
+    "baseline": "1005cf65269babce736cc0156a3700a9dae15349",
+    "reviewed": "2026-12-17",
+    "documented_commit": "1005cf65269babce736cc0156a3700a9dae15349",
+    "release_source": "6822b6d7d2caa379db0c6038219717521c73fea5",
+    "release_version": "v0.3.3"
   },
   {
     "page": "ecosystem/fastls-rpc.md",
     "repo": "fastls-rpc",
     "file": "README.md",
-    "baseline": "c3b38f51290c1464d9f77ded740bfc9e7899d2d5",
-    "reviewed": "2026-11-22",
-    "documented_commit": "c3b38f51290c1464d9f77ded740bfc9e7899d2d5"
+    "baseline": "915f56728051da9e91c8e61d36ba1ff4271264eb",
+    "reviewed": "2026-12-17",
+    "documented_commit": "915f56728051da9e91c8e61d36ba1ff4271264eb",
+    "release_source": "d318242e0de18bb08e4bcb1a84ddb5d0f97889e9",
+    "release_version": "v0.3.4"
   },
   {
     "page": "ecosystem/fastls-mitm.md",
     "repo": "fastls-mitm",
     "file": "README.md",
-    "baseline": "813484f98c0519e51ae179239a48fbfa54e75db3",
-    "reviewed": "2026-11-22",
-    "documented_commit": "813484f98c0519e51ae179239a48fbfa54e75db3"
+    "baseline": "26f12d776182b0a322aadfad1011b644a8dbfae1",
+    "reviewed": "2026-12-17",
+    "documented_commit": "26f12d776182b0a322aadfad1011b644a8dbfae1",
+    "release_source": "01327ebe176c48d6392430105a5bea9003da93d8",
+    "release_version": "v0.1.5"
   },
   {
     "page": "ecosystem/ftransport.md",
@@ -155,9 +176,11 @@
     "page": "ecosystem/imitate.md",
     "repo": "imitate",
     "file": "README.md",
-    "baseline": "7d105953ef6a49dee5eb18c7cba50e2ddb67712f",
-    "reviewed": "2026-11-22",
-    "documented_commit": "7d105953ef6a49dee5eb18c7cba50e2ddb67712f"
+    "baseline": "98e5d3b7f86c90607a5c18153ae53694a830fc09",
+    "reviewed": "2026-12-17",
+    "documented_commit": "98e5d3b7f86c90607a5c18153ae53694a830fc09",
+    "release_source": "bfb82e6f7b006c388028b703c5e24da92528f772",
+    "release_version": "v0.1.4"
   },
   {
     "page": "ecosystem/fastls-lab.md",
@@ -179,8 +202,13 @@
     "page": "reference/browser-profiles.md",
     "repo": "fastls-ffi",
     "file": "FINGERPRINTS.zh-CN.md",
-    "baseline": "4d8b66b48fda97163edc51208f29948fb8add000",
-    "documented_commit": "4d8b66b48fda97163edc51208f29948fb8add000",
-    "reviewed": "2026-11-22"
+    "baseline": "a4f2055efa58369a107eaf48b4259ee9dc3c17b2",
+    "documented_commit": "a4f2055efa58369a107eaf48b4259ee9dc3c17b2",
+    "reviewed": "2026-12-17",
+    "release_source": "adb78478089545bd8012c46af51267a05ffbb865",
+    "release_versions": {
+      "python": "0.7.4",
+      "node": "0.16.4"
+    }
   }
 ]

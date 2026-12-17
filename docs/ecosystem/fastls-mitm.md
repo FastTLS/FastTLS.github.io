@@ -1,6 +1,8 @@
 # Fastls MITM 代理
 
-当前版本 **v0.1.4** 固定 Go **v0.2.1**、profile **v0.1.1**、ftransport **v0.1.2** 和 imitate **v0.1.3**。显式 chrome158、edge158、firefox160 可选择新 Windows 配置，地址策略、审计和停机契约保持。
+> 已发布 v0.1.5：已核对下载归档、签名来源、模块身份与实际安装，见[发行说明](../releases/index.md)。
+
+当前版本 **v0.1.5** 固定 Go **v0.2.1**、profile **v0.1.1**、ftransport **v0.1.2** 和 imitate **v0.1.4**。显式 chrome159、edge159、firefox162 可选择新 Windows 配置，地址策略、审计和停机契约保持。
 
 
 ## 服务 0.1.2：地址策略与升级
@@ -90,7 +92,7 @@ FastTLS 自有代码采用 [Apache-2.0](https://github.com/FastTLS/fastls-mitm/b
 
 ---
 
-来源：[FastTLS/fastls-mitm · README.md](https://github.com/FastTLS/fastls-mitm/blob/4074759048bd4375cf5d047538d892ff9d3154b9/README.md)。核对日期：2026-10-27；文档来源提交 `4074759048bd`。高级能力以实际安装版本为准。
+来源：[FastTLS/fastls-mitm · README.md](https://github.com/FastTLS/fastls-mitm/blob/26f12d776182b0a322aadfad1011b644a8dbfae1/README.md)。核对日期：2026-12-17；文档来源提交 `26f12d776182`。高级能力以实际安装版本为准。
 
 ## v0.1.1 升级说明（历史）
 

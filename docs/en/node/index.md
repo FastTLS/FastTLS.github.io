@@ -1,14 +1,14 @@
 # Fastls Node.js SDK
 
-Python **0.7.3** / Node **0.16.3** bundle imitate **v0.1.3**. Use explicit selectors for the verified Windows Chrome/Edge 158 and Firefox 160 data; see [maintenance and delivery](../reference/browser-profiles.md).
+Python **0.7.4** / Node **0.16.4** bundle imitate **v0.1.4**. Use explicit selectors for the verified Windows Chrome/Edge 159 and Firefox 162 data; see [maintenance and delivery](../reference/browser-profiles.md).
 
-The installation example uses stable 0.16.3 with imitate v0.1.3 Windows browser data; see [release status](../releases/index.md).
+The installation example uses stable 0.16.4 with imitate v0.1.4 Windows browser data; see [release status](../releases/index.md).
 
 Python 0.7.0 / Node 0.16.0 add seven typed H3 options, capability discovery and effective snapshots, pinning Go v0.2.0. Select explicit H3 and configure only at Session creation; requests cannot replace it. Libraries without `http3_config_v1` reject before allocation. See [H3 configuration](../reference/h3-policy.md).
 
 Explicit H3 can use a trusted Session address policy in Python 0.7.0 / Node 0.16.0. Both SDKs require native `http3_address_policy_v1`; older libraries reject the combination before allocation. See [H3 policy](../reference/h3-policy.md).
 
-Node.js 22+ bindings for Fastls C ABI v1, with Promise APIs, TypeScript declarations, ESM, and CommonJS. This guide covers **0.16.3**.
+Node.js 22+ bindings for Fastls C ABI v1, with Promise APIs, TypeScript declarations, ESM, and CommonJS. This guide covers **0.16.4**.
 
 H1/H2, streaming uploads/downloads, duplex, SSE, WebSocket, session cookies, and HTTP/HTTPS/SOCKS proxies are supported. Go performs network I/O through Koffi in the current process; Python and RPC services are unnecessary.
 
@@ -21,7 +21,7 @@ Only the Node main thread is supported, not worker_threads, Electron, Bun, or br
 Install the stable release:
 
 ```sh
-npm install @fastls/fastls@0.16.3
+npm install @fastls/fastls@0.16.4
 ```
 
 The main package installs the matching native optional dependency. Keep optional dependencies enabled. Platforms are Windows x64, Linux glibc x64/arm64, and macOS x64/arm64; musl and other architectures have no bundled package. Minimum OS/runtime requirements are recorded in native/manifest.json.
@@ -291,6 +291,10 @@ WS and HTTP share the JavaScript jar; native code stores no cookies. cookieMode:
 
 test:quick is local short feedback, test:ws covers 25 WS and 16 shared-cookie cases, and test:ws:soak independently checks 60-second/32-concurrency recovery. None replaces complete 231-case source/install regressions and the native matrix. test:compat separately verifies current cookie send/override/failed-handshake behavior.
 
+## Resource validation scope
+
+The [Linux generic resource job](https://github.com/FastTLS/fastls-ffi/actions/runs/50007174019/job/154150635984) for final main `adb7847` passed with Node **24.22.3** and its default heap configuration. The test command explicitly enables `--expose-gc`, without heap limits such as `--max-semi-space-size` or `--max-old-space-size`; the original standard test arguments remain. The original workload completed **53,690 requests in 300.089628 seconds**. Recovered RSS growth was **90,681,344 bytes**, below the original **100,663,296-byte (96 MiB)** limit; peak growth was **94,609,408 bytes**, below **134,217,728 bytes (128 MiB)**. Peak Go heap growth was **6,701,056 bytes**, with **zero** FD and goroutine growth. Native inputs were checked against the source. This result applies to the recorded Linux workload and inputs, not arbitrary workloads. The November 22 default-VM failure and separate controlled-parameter pass remain historical evidence. Other platforms and formal packages are verified separately.
+
 ## Native readiness notifications
 
 auto selects session_notifications when available, otherwise polling, while still requiring transport_context_v1 and other SDK prerequisites. required rejects missing notification support before context creation; poll explicitly selects the scheduler.
@@ -326,7 +330,7 @@ Library selection: explicit library → FASTLS_LIBRARY → embedded manifest →
 
 ---
 
-Source: [FastTLS/fastls-ffi · node/README.md](https://github.com/FastTLS/fastls-ffi/blob/84a568d35f4680eb7b8b5425d898d33c8eaecf2f/node/README.md). Reviewed 2026-10-30.
+Source: [FastTLS/fastls-ffi · node/README.md](https://github.com/FastTLS/fastls-ffi/blob/a4f2055efa58369a107eaf48b4259ee9dc3c17b2/node/README.md). Reviewed 2026-12-17.
 
 ## Session capabilities and explicit HTTP/3
 

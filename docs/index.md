@@ -29,6 +29,6 @@ features:
     link: /node/
 ---
 
-当前版本：Go 核心 **v0.1.1** · Python **0.1.4** · Node.js **0.10.1**。
+当前版本：Go核心 **v0.2.1** · Python **0.7.4** · Node.js **0.16.4**；安装与验收范围见版本说明。
 
 [查看平台与功能限制](/concepts/support) · [版本说明与升级](/releases/)

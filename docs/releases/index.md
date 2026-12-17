@@ -1,15 +1,25 @@
 # 版本、安装渠道与升级
 
-核对日期：2026-11-22。建议固定版本安装；默认标签可能变化。
+核对日期：2026-12-17。以下SDK、服务与CLI已完成正式发行、来源和实际安装核验。请固定精确版本，registry默认标签可能变化。
 
-- Go Fastls：**v0.2.1**；profile **v0.1.1**、ftransport **v0.1.2**，本批无需修改底层协议。
-- 独立指纹库 imitate：**v0.1.3**，数据修订 `browser-8ee4c22c6b779cbb`。
-- Python：**fastls==0.7.3**；Node：**@fastls/fastls@0.16.3**，六个 npm 包使用同一版本。
-- Fetch **v0.3.2**、RPC **v0.3.3**、MITM **v0.1.4**、fcurl **v0.2.3**：各自 GitHub Releases 的独立产物。
+- Go Fastls **v0.2.1**、profile **v0.1.1**、ftransport **v0.1.2** 保持固定核心图。
+- 已发布源模块 imitate **v0.1.4**，数据修订 `browser-269fba07cce9aef8`。
+- 已发布SDK：Python **fastls==0.7.4**、Node **@fastls/fastls@0.16.4**；六个npm包必须采用同一版本。
+- 已发布服务/CLI：[Fetch **v0.3.3**](https://github.com/FastTLS/fastls-fetch/releases/tag/v0.3.3)、[RPC **v0.3.4**](https://github.com/FastTLS/fastls-rpc/releases/tag/v0.3.4)、[MITM **v0.1.5**](https://github.com/FastTLS/fastls-mitm/releases/tag/v0.1.5)、[fcurl **v0.2.4**](https://github.com/FastTLS/fastls-curl/releases/tag/v0.2.4)。
+
+## 2026-12-17：SDK、服务与CLI交付
+
+五个依赖升级PR已合并。已发布SDK、服务与CLI采用 imitate v0.1.4 的Windows Chrome159、Edge159与Firefox162配置。四个服务/CLI发行已核对下载产物、精确源码/模块身份、签名来源与实际安装；SDK也已核对registry版本、包摘要、签名来源与实际安装；PR合并或候选绿色不能单独证明已经发布。见[源库维护与用户升级](../reference/browser-profiles.md)。
+
+本次最终 main `adb7847` 的 [Linux通用资源任务](https://github.com/FastTLS/fastls-ffi/actions/runs/50007174019/job/154150635984)使用 Node **24.22.3** 的默认堆配置；测试命令显式启用 `--expose-gc`，没有 `--max-semi-space-size` 或 `--max-old-space-size` 等堆限制，其余标准测试参数保持原场景。在 **300.089628秒、53,690次请求**的原场景中，RSS恢复增量 **90,681,344字节**低于原 **100,663,296字节（96MiB）**门槛，峰值增量 **94,609,408字节**低于原 **134,217,728字节（128MiB）**门槛；Go heap峰值增量 **6,701,056字节**，FD和goroutine增量均为 **0**，任务通过。原生输入与源码绑定已核对；该结果只适用于记录的Linux场景与实际输入，不外推任意负载。11月22日默认VM失败与受控参数通过的历史结果仍保留；其它平台检查和正式包装分别核对。
+
+源工作流每天六次机会，仅在三产品真实采集均新鲜时按18小时条件跳过。新配置的[真实自然事件50010137571](https://github.com/FastTLS/imitate/actions/runs/50010137571)于北京时间12月17日16:26:52创建、16:28:45成功完成；默认分支v2和该run提交里的workflow/selector内容hash均与冻结配置匹配，select、三个capture和adopt全部success。本次属于三产品任务执行而非轻量跳过，不代表下游自动升级或完整浏览器/H3指纹一致。原16:04尚未观察的结论仍保留其历史时点。
+
+11月1日Node0.16.1曾部分上传，现存记录尚未证明该精确版本补齐。后续0.16.2/0.16.3完整发行不证明0.16.1已完成，也不自动授权恢复其过期窗口。以下历史章节保持原交付范围。
 
 ## 2026-11-22：浏览器指纹交付
 
-上述 SDK、服务和 CLI 固定 imitate v0.1.3，包含 Chrome 158.0.8127.37、Edge 158.0.4370.33、Firefox 160.0.1 的 Windows x64 冷导航配置。每日源库维护不自动升级既有安装；请显式升级或通过 ProfileStore 导入和固定 Bundle。三个服务补齐 firefox159／firefox160 选择，既有默认 selector 保持兼容。
+11月22日正式版本为 Python **0.7.3**、Node **0.16.3**、Fetch **v0.3.2**、RPC **v0.3.3**、MITM **v0.1.4** 和 fcurl **v0.2.3**，固定 imitate v0.1.3（`browser-8ee4c22c6b779cbb`），包含 Chrome 158.0.8127.37、Edge 158.0.4370.33、Firefox 160.0.1 的 Windows x64 冷导航配置。每日源库维护不自动升级既有安装；请显式升级或通过 ProfileStore 导入和固定 Bundle。三个服务补齐 firefox159／firefox160 选择，既有默认 selector 保持兼容。
 
 本批按依赖和原生打包风险进行跨平台、竞态、短时资源与实际安装检查；每份发行物核对来源和摘要。npm 通过既有 GitHub Actions OIDC Trusted Publisher 发布。验证范围和自动更新边界见[浏览器配置维护](../reference/browser-profiles.md)。
 

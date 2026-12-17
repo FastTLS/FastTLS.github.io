@@ -29,6 +29,6 @@ features:
     link: /en/node/
 ---
 
-Available versions: Go core **v0.1.1** · Python **0.1.4** · Node.js **0.10.1**.
+Current versions: Go core **v0.2.1** · Python **0.7.4** · Node.js **0.16.4**. See the release notes for installation and evidence scope.
 
 [Supported platforms and limitations](/en/concepts/support) · [Release notes and upgrades](/en/releases/)

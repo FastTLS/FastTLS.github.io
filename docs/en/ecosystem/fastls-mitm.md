@@ -1,6 +1,8 @@
 # Fastls MITM proxy
 
-Current **v0.1.4** pins Go **v0.2.1**, profile **v0.1.1**, ftransport **v0.1.2** and imitate **v0.1.3**. Explicit chrome158, edge158 and firefox160 select the updated Windows profiles. Policy, audit and shutdown contracts remain unchanged.
+> Published v0.1.5: downloaded archives, signed source, module identities and actual installation have been verified. See [release notes](../releases/index.md).
+
+Current **v0.1.5** pins Go **v0.2.1**, profile **v0.1.1**, ftransport **v0.1.2** and imitate **v0.1.4**. Explicit chrome159, edge159 and firefox162 select the updated Windows profiles. Policy, audit and shutdown contracts remain unchanged.
 
 
 ## Service 0.1.2: destination policy and upgrade
@@ -66,7 +68,7 @@ Report redacted reproductions via [issues](https://github.com/FastTLS/fastls-mit
 
 ---
 
-Source: [FastTLS/fastls-mitm · README.md](https://github.com/FastTLS/fastls-mitm/blob/4074759048bd4375cf5d047538d892ff9d3154b9/README.md). Reviewed 2026-10-27.
+Source: [FastTLS/fastls-mitm · README.md](https://github.com/FastTLS/fastls-mitm/blob/26f12d776182b0a322aadfad1011b644a8dbfae1/README.md). Reviewed 2026-12-17.
 
 ## Upgrading to v0.1.1 (historical)
 

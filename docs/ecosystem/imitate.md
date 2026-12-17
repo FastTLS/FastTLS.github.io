@@ -1,24 +1,24 @@
 # imitate
 
-## 每日维护与已发布数据（2026-11-22）
+## 源库维护与本次交付（2026-12-17）
 
-`imitate v0.1.3` 包含 Chrome **158.0.8127.37**、Edge **158.0.4370.33** 和 Firefox **160.0.1** 的 Windows 配置，数据修订为 `browser-8ee4c22c6b779cbb`。使用规范 ID `chrome/158/windows`、`edge/158/windows`、`firefox/160/windows`；既有默认 selector 保持兼容，不保证默认别名选中这批实测版本。三个服务也支持显式的 `chrome158`、`edge158`、`firefox160` 名称。
+已发布的 `imitate v0.1.4` 包含 Chrome **159.0.8154.108**、Edge **159.0.4402.55** 和 Firefox **162.0.1** 的 Windows 配置，数据修订为 `browser-269fba07cce9aef8`，完整目录共154项。使用规范 ID `chrome/159/windows`、`edge/159/windows`、`firefox/162/windows`；既有默认 selector 保持兼容，不保证默认别名选中这些实测版本。服务接受的显式名称为 `chrome159`、`edge159`、`firefox162`。
 
-[每日维护工作流](https://github.com/FastTLS/imitate/blob/v2/.github/workflows/browser-maintenance.yml)于北京时间 **10:17**（02:17 UTC）检查官方稳定版。每产品采集三个 TLS/H1/H2 场景、各五个独立冷进程；验证原始观察、完整 Spec 和六项在线/离线回放后，独立采用任务正常快进提交至默认分支。采集任务只读；采用任务具有受限的内容写权限。失败保留证据，不移动标签、不强制覆盖分支；可从已完成的可信运行恢复采用。版本与输入未变时复用已验证证据，仍导出快照。
+[源库维护工作流](https://github.com/FastTLS/imitate/blob/8adc1867c3c8729aa9ed5518d648079cee6d6eea/.github/workflows/browser-maintenance.yml)每天提供六次机会，cron 为 `17 2,6,10,14,18,22 * * *`（UTC）。只有 Chrome、Edge、Firefox 三产品的真实成功采集均在过去18小时内，才跳过重复采集；绿色轻量跳过不会刷新采集时钟。GitHub 调度可能延迟或丢弃排队任务，配置存在不等于自动事件已验收。新配置的[真实自然事件50010137571](https://github.com/FastTLS/imitate/actions/runs/50010137571)于北京时间12月17日16:26:52创建、16:28:45成功完成；默认分支与该run提交中的workflow/selector内容hash均已核对匹配，select、三个capture和adopt共5个job全部success，属于三产品任务执行而非轻量跳过。该结果不代表目录必有变更、下游自动升级或完整浏览器/H3指纹一致。手动触发不能代替schedule证明，原16:04尚未观察的记录保留其历史时点。调度边界见 [GitHub 官方说明](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。
 
-验证范围仅为 Windows x64 冷导航：Chrome 为 en-US 有界面最小化；Edge 为 en-US 窗口移至屏幕外并使用软件图形模式；Firefox 为 zh-CN 无头。Chromium 扩展成员和参数的比较不证明随机顺序分布等价；恢复连接、ECH、其它系统、H3 和整个浏览器行为未获认证，ML-DSA 仍仅为声明能力。浏览器签名、完整版本及适用的官方摘要均在采集阶段核验；Chrome 本地 SHA256 不冒充厂商摘要。
+每产品采集三个 TLS/H1/H2 场景、各五个独立冷进程；验证原始观察、完整 Spec 和六项在线/离线回放后，由独立采用任务正常快进提交至默认分支。采集只读，采用具有受限写权限。失败保留证据，不移动标签、不强制覆盖分支；版本与输入未变时可复用相同来源的验证，仍导出固定快照。
 
-**源库采用与用户升级是两步。** 每日任务不会自动发布新的 Go 模块、Python／npm 包或服务二进制，也不会在导入、创建会话或请求时下载更新。Python **0.7.3**、Node **0.16.3**、Fetch **v0.3.2**、RPC **v0.3.3**、MITM **v0.1.4** 和 fcurl **v0.2.3** 固定本批模块；旧安装须升级或使用已有 `ProfileStore` 显式导入、核对摘要、固定及回滚 Bundle。原始采集报告和离线快照见 [Actions 记录](https://github.com/FastTLS/imitate/actions/workflows/browser-maintenance.yml)；固定模块来源见 [v0.1.3](https://github.com/FastTLS/imitate/releases/tag/v0.1.3)。Bundle 对应固定版本，不代表未来数据自动更新。
+证据仅覆盖 Windows x64 冷导航：Chrome 为 en-US 有界面最小化；Edge 为 en-US 窗口移至屏幕外并使用软件图形模式；Firefox 为 zh-CN 无头。Chromium 扩展成员和参数比较不证明随机顺序分布等价；恢复连接、ECH、其它系统、H3 和整个浏览器行为未获认证，ML-DSA 仍仅为声明能力。Chrome 本地 SHA256 不冒充厂商摘要。
+
+**源库采用、模块发行与用户升级分别核对。** Python **0.7.4**、Node **0.16.4** 已完成正式发行、来源与安装核验；Fetch **v0.3.3**、RPC **v0.3.4**、MITM **v0.1.5** 和 fcurl **v0.2.4** 已完成正式发行与安装验收，均采用此模块。11月22日 Python0.7.3、Node0.16.3 与对应服务/CLI 已正式交付，固定的是 imitate v0.1.3。源库维护不会自动发布这些消费者，也不会在导入、创建会话或请求时下载更新。旧安装须显式升级，或通过现有 `ProfileStore` 导入、核对摘要、固定及回滚单产品 Bundle。原始采集和快照见 [Actions](https://github.com/FastTLS/imitate/actions/workflows/browser-maintenance.yml)，已发布源模块见 [v0.1.4](https://github.com/FastTLS/imitate/releases/tag/v0.1.4)。
 
 ```sh
 go get github.com/FastTLS/fastls@v0.2.1
-go get github.com/FastTLS/imitate@v0.1.3
-go run github.com/FastTLS/imitate/cmd/imitate-export@v0.1.3 -output fingerprints.json
+go get github.com/FastTLS/imitate@v0.1.4
+go run github.com/FastTLS/imitate/cmd/imitate-export@v0.1.4 -output fingerprints.json
 ```
 
-Go 导出的完整目录由 Go 的离线 Provider 加载；Python／Node 的 ProfileStore 使用 Actions 单产品候选中的 ProfileBundle v1，不直接导入完整目录快照。
-
-Python／Node 的正式包自带原生库和固定数据，普通安装无需 Go。手动采集入口仍保留：[Firefox](https://github.com/FastTLS/imitate/blob/v2/tools/firefox/README.md)、[Chrome／Edge](https://github.com/FastTLS/imitate/blob/v2/tools/chromium/README.md)、[维护及恢复说明](https://github.com/FastTLS/imitate/blob/v2/tools/maintenance/README.md)。
+Go 导出的完整目录由 Go 离线 Provider 加载；Python/Node 的 ProfileStore 使用单产品 ProfileBundle v1，不能直接导入完整目录快照。Bundle 只对应固定版本，不是自动未来数据订阅。普通 Python/Node 平台包内置原生库与固定数据，无需 Go。手动采集入口仍保留：[Firefox](https://github.com/FastTLS/imitate/blob/v2/tools/firefox/README.md)、[Chrome/Edge](https://github.com/FastTLS/imitate/blob/v2/tools/chromium/README.md)、[维护与恢复](https://github.com/FastTLS/imitate/blob/v2/tools/maintenance/README.md)。
 
 
 [English documentation](https://fasttls.github.io/en/ecosystem/imitate)
@@ -28,7 +28,7 @@ FastTLS 官方独立指纹生成库。模块为 `github.com/FastTLS/imitate`，�
 ## 安装
 
 ```sh
-go get github.com/FastTLS/imitate@v0.1.3
+go get github.com/FastTLS/imitate@v0.1.4
 ```
 
 需要 Go 1.26+。本库不联网获取或运行浏览器，不发送 HTTP 请求，不替代 TLS 传输。以下片段须配合 context、profile 与 imitate 的对应导入。
@@ -85,7 +85,7 @@ go test ./...
 
 导出文件通过 Fastls 的 `imitate.Register(data)` 得到隔离的离线 Provider，无全局注册、不加载脚本。数据仓库只维护证据和固定导出物，可执行配方的维护入口在本仓库。
 
-稳定模块版本为 `v0.1.3`；默认分支的数据修订不等于已经发布的新模块版本。来源与第三方声明见 [NOTICE.md](https://github.com/FastTLS/imitate/blob/v2/NOTICE.md)。
+稳定模块版本为 `v0.1.4`；默认分支的数据修订不等于已经发布的新模块版本。来源与第三方声明见 [NOTICE.md](https://github.com/FastTLS/imitate/blob/v2/NOTICE.md)。
 
 用户请求头优先于默认值，包括显式空值。WithUserAgent 只覆盖 HTTP UA，不再重新生成其余身份头；未找到指纹返回错误。详见 [指纹与请求头](https://fasttls.github.io/concepts/fingerprints)。
 
@@ -106,6 +106,6 @@ go test ./...
 
 ---
 
-来源：[FastTLS/imitate · README.md](https://github.com/FastTLS/imitate/blob/fd10ea4393408e904ae2866ecbfe3efaaaa6ad8e/README.md)。核对日期：2026-10-27；文档来源提交 `fd10ea439340`。高级能力以实际安装版本为准。
+来源：[FastTLS/imitate · README.md](https://github.com/FastTLS/imitate/blob/98e5d3b7f86c90607a5c18153ae53694a830fc09/README.md)。核对日期：2026-12-17；文档来源提交 `98e5d3b7f86c`。高级能力以实际安装版本为准。
 
 v0.1.1 补充许可证与来源材料；本次不更新浏览器配置目录。profile 模块仍为 v0.1.0。

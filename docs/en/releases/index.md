@@ -1,15 +1,25 @@
 # Versions, installation channels, and upgrades
 
-Checked on 2026-11-22. Pin exact versions; default registry tags can change.
+Checked on 2026-12-17. The SDK, service and CLI releases below have completed publication, provenance and installation checks. Pin exact versions; registry defaults can change.
 
-- Go Fastls: **v0.2.1**, profile **v0.1.1**, ftransport **v0.1.2**. No transport implementation update is required for this delivery.
-- Independent generator imitate: **v0.1.3**, data revision `browser-8ee4c22c6b779cbb`.
-- Python: **fastls==0.7.3**; Node: **@fastls/fastls@0.16.3**, with matching versions across all six npm packages.
-- Fetch **v0.3.2**, RPC **v0.3.3**, MITM **v0.1.4**, fcurl **v0.2.3**: independent GitHub Release artifacts.
+- Go Fastls **v0.2.1**, profile **v0.1.1** and ftransport **v0.1.2** remain the fixed core graph.
+- Published source module imitate **v0.1.4**, revision `browser-269fba07cce9aef8`.
+- Published SDKs: Python **fastls==0.7.4** and Node **@fastls/fastls@0.16.4**, with matching versions required across all six npm packages.
+- Published service/CLI releases: [Fetch **v0.3.3**](https://github.com/FastTLS/fastls-fetch/releases/tag/v0.3.3), [RPC **v0.3.4**](https://github.com/FastTLS/fastls-rpc/releases/tag/v0.3.4), [MITM **v0.1.5**](https://github.com/FastTLS/fastls-mitm/releases/tag/v0.1.5) and [fcurl **v0.2.4**](https://github.com/FastTLS/fastls-curl/releases/tag/v0.2.4).
+
+## 2026-12-17: SDK, service and CLI delivery
+
+The five dependency-upgrade PRs have merged. The published SDKs, services and CLI adopt imitate v0.1.4 with Windows Chrome 159, Edge 159 and Firefox 162 profiles. The four service/CLI releases passed checks of downloaded artifacts, exact source/module identities, signed provenance and installed behavior. SDK registry versions, package digests, signed provenance and installed behavior were also checked. A merged PR or green candidate alone does not establish publication. See [source maintenance and consumer upgrades](../reference/browser-profiles.md).
+
+The [Linux generic resource job](https://github.com/FastTLS/fastls-ffi/actions/runs/50007174019/job/154150635984) for final main `adb7847` passed with Node **24.22.3** and its default heap configuration. The test command explicitly enables `--expose-gc`, without heap limits such as `--max-semi-space-size` or `--max-old-space-size`; the original standard test arguments remain. The original workload completed **53,690 requests in 300.089628 seconds**. Recovered RSS growth was **90,681,344 bytes**, below the original **100,663,296-byte (96 MiB)** limit; peak growth was **94,609,408 bytes**, below **134,217,728 bytes (128 MiB)**. Peak Go heap growth was **6,701,056 bytes**, with **zero** FD and goroutine growth. Native inputs were checked against the source. This result applies to the recorded Linux workload and inputs, not arbitrary workloads. The November 22 default-VM failure and separate controlled-parameter pass remain historical evidence. Other platforms and formal packages are verified separately.
+
+The source workflow offers six daily opportunities and checks the freshness of all three actual captures over 18 hours. The new configuration's [real schedule event 50010137571](https://github.com/FastTLS/imitate/actions/runs/50010137571) was created on December 17 at 08:26:52 UTC and completed successfully at 08:28:45 UTC. Workflow/selector hashes matched the frozen configuration in both default v2 and the run commit; select, three captures and adopt all succeeded. This was a three-product pipeline, not a lightweight skip, and does not establish automatic consumer upgrades or whole-browser/H3-fingerprint equivalence. The earlier 08:04 UTC unobserved state remains historical evidence.
+
+The November 1 Node 0.16.1 publication was partial, and the retained records do not prove completion of that exact version. Complete later 0.16.2/0.16.3 releases do not prove 0.16.1 completion or authorize recovery of its expired window. Historical sections below retain their original scope.
 
 ## 2026-11-22: browser fingerprint delivery
 
-These SDK, service and CLI releases pin imitate v0.1.3, including Windows x64 cold-navigation profiles based on Chrome 158.0.8127.37, Edge 158.0.4370.33 and Firefox 160.0.1. Daily source maintenance does not upgrade existing installations. Upgrade explicitly or import and pin a Bundle through ProfileStore. Services now accept firefox159/firefox160; existing default selectors remain compatible.
+The November 22 releases were Python **0.7.3**, Node **0.16.3**, Fetch **v0.3.2**, RPC **v0.3.3**, MITM **v0.1.4** and fcurl **v0.2.3**. These releases pin imitate v0.1.3 (`browser-8ee4c22c6b779cbb`), including Windows x64 cold-navigation profiles based on Chrome 158.0.8127.37, Edge 158.0.4370.33 and Firefox 160.0.1. Daily source maintenance does not upgrade existing installations. Upgrade explicitly or import and pin a Bundle through ProfileStore. Services now accept firefox159/firefox160; existing default selectors remain compatible.
 
 Dependency/native packaging risk requires platform, race, short resource and real installation checks, with source/digest verification of released bytes. npm publication uses the existing GitHub Actions OIDC Trusted Publisher. See [browser maintenance](../reference/browser-profiles.md) for evidence scope and automation boundaries.
 

@@ -20,9 +20,9 @@
     {
       "chinese": "ecosystem/fastls-fetch.md",
       "english": "en/ecosystem/fastls-fetch.md",
-      "reviewed": "2026-11-22",
-      "chinese_sha256": "517fa5dcfd4ec411fdfa1acb37c4b1d8d46337318cd4fddad4440bb078287620",
-      "english_sha256": "4fdf703a658450560b5279aee8a400a4ee221676fca6581718b4d76f1b9d6fb8"
+      "reviewed": "2026-12-17",
+      "chinese_sha256": "304f5d991f20b4b17fa9c944a0b5e5fb27380c66859bbb01fa1ecd2f369254d1",
+      "english_sha256": "8b3532ea3f6b2176b188322f4922e3c4fbd6995b6a396a3e0c24b8fbceff3070"
     },
     {
       "chinese": "ecosystem/fastls-lab.md",
@@ -34,16 +34,16 @@
     {
       "chinese": "ecosystem/fastls-mitm.md",
       "english": "en/ecosystem/fastls-mitm.md",
-      "reviewed": "2026-11-22",
-      "chinese_sha256": "3182b3c6efdeabc6f742f24a52de4cf56072c0f8abd5dc31603a8442d2642107",
-      "english_sha256": "9230dd5e15bd01a9e571eb62c9decf7d473e3f779487264faba9d6f48d44c2d5"
+      "reviewed": "2026-12-17",
+      "chinese_sha256": "7a3040bff038562633eaccb0c9bedc574db5aef5583f590174c14f130bc67127",
+      "english_sha256": "e9a83b83e23bc923b7e7af90a85e6ce1661887cacf029ba6ac473a2f8cd36b00"
     },
     {
       "chinese": "ecosystem/fastls-rpc.md",
       "english": "en/ecosystem/fastls-rpc.md",
-      "reviewed": "2026-11-22",
-      "chinese_sha256": "bf98d924aeeb12cd9db917016596d52f15af00faa9326519c9361b6a49f23dec",
-      "english_sha256": "de552f010150cc77fdb298ecd2b786f98d868b0a76926152749d097d9a0677b4"
+      "reviewed": "2026-12-17",
+      "chinese_sha256": "73439c326ae9bba336e3fbe913237e90d534d9a7cb16c34c8f335ab43348a6f4",
+      "english_sha256": "36889dfc4cee4f2e295c484cc4927acbec981df65b0243fb017f79f15381daa5"
     },
     {
       "chinese": "ecosystem/ftransport.md",
@@ -55,9 +55,9 @@
     {
       "chinese": "ecosystem/imitate.md",
       "english": "en/ecosystem/imitate.md",
-      "reviewed": "2026-11-22",
-      "chinese_sha256": "f8cbfc29dced65f4a5dcdb772ee577b40a718df4a0f786db6e23c260d80e23e2",
-      "english_sha256": "ab668ed8ea49d08c980ae22cc2cc3669d7eee76c3ff64bd3f0cdebf6502d4fc9"
+      "reviewed": "2026-12-17",
+      "chinese_sha256": "65fc77c1b3dbae3b9079bef6e01b5fc6fdd7d31ef79b45c52a668c43c241b4a5",
+      "english_sha256": "87c85490b8b3396ba1f2b585d8a93f85583b3f5775ec3bb3b936f0b0d0c68a32"
     },
     {
       "chinese": "ecosystem/index.md",
@@ -118,9 +118,9 @@
     {
       "chinese": "index.md",
       "english": "en/index.md",
-      "reviewed": "2026-10-27",
-      "chinese_sha256": "efd6ef8656686b1839a058aca8f72c63517c3cc0094e607e0324b02c0b6e4850",
-      "english_sha256": "cd1c79a929076af1b239ce92e2cf10694273b89dc8418cedf066f10543064ed0"
+      "reviewed": "2026-12-17",
+      "chinese_sha256": "ed6fbc2c41a4ed93b2f4b819cf731d95821a0790caf600463429a43fbcdfe6ea",
+      "english_sha256": "6e2e897a5752f3f02a151ea69677472159e1982bc8ef22b6984a55b258b01991"
     },
     {
       "chinese": "legal.md",
@@ -139,23 +139,23 @@
     {
       "chinese": "node/index.md",
       "english": "en/node/index.md",
-      "reviewed": "2026-11-22",
-      "chinese_sha256": "5ead8d95df1ea1e43f9aca92bada9a722c0b16713c7b17d6eb32d79c4cdcc281",
-      "english_sha256": "423b6d575c995bb5214f430b283eac886031c2123890326cfd078f17c8c2f68c"
+      "reviewed": "2026-12-17",
+      "chinese_sha256": "b8c8f77e484a33439eb2b00883f096c6d507e12d2b9b17d3abc90a7e49829cb8",
+      "english_sha256": "4355ca51bf034d524d16922dfe8a352c444f0ef4a90ca0c36ee99997813518f3"
     },
     {
       "chinese": "python/index.md",
       "english": "en/python/index.md",
-      "reviewed": "2026-11-22",
-      "chinese_sha256": "511a87f66a309d06aaaafddc8f68c4cc2a318eb8e308f210b7957c8d19de7598",
-      "english_sha256": "9c5ee997e1efa966ffbc1f3b11091fd04b7bfe37e37d0c4d2211c36d5ed05e39"
+      "reviewed": "2026-12-17",
+      "chinese_sha256": "65b57e7f5e6759a230484cdba9941ae033a19bcc81780c805b90410d81c19f03",
+      "english_sha256": "eff82dabb0b9cadde14a1a71b5e9daef71b05cf8cf2ee8a139166194d64e9556"
     },
     {
       "chinese": "python/install.md",
       "english": "en/python/install.md",
-      "reviewed": "2026-11-22",
-      "chinese_sha256": "d88da5a846d998f45047ca7525025f9b1e49d035aee680bf661c350e2baf26cd",
-      "english_sha256": "d7b0ac6798c9b685edd9d7954a3bc23ad2c8d30febb49120f2ca76a1687c1e27"
+      "reviewed": "2026-12-17",
+      "chinese_sha256": "7745d6cfa950c61404fab834cdb955bacfbbeb8ac7e4fe446e4ac17d2458bfd2",
+      "english_sha256": "a32e7f92bb4372c5b8e73972a6e68f9337b071b3ba1e1a8422548a2a30cf9148"
     },
     {
       "chinese": "reference/abi.md",
@@ -230,9 +230,9 @@
     {
       "chinese": "releases/index.md",
       "english": "en/releases/index.md",
-      "reviewed": "2026-11-22",
-      "chinese_sha256": "6e3679fa664d1d8cf0aa9721c395969f1e3ab6370bb6505638c46b986b0c00e0",
-      "english_sha256": "58307646b09dafbd9dba523bac0dce6554dac1b8664f07e80cbeb4c11e3c2f27"
+      "reviewed": "2026-12-17",
+      "chinese_sha256": "157ad4bd96389b69b05764852aa5e348218853b6b7eef51450536a5cee11dd63",
+      "english_sha256": "c4698bbfb7e4a4cb563f3f3cf67f0968d3c0d187bfe4b3d7758b14bd8c0ed5b9"
     },
     {
       "chinese": "reference/reliability.md",
@@ -244,9 +244,9 @@
     {
       "chinese": "reference/browser-profiles.md",
       "english": "en/reference/browser-profiles.md",
-      "reviewed": "2026-11-22",
-      "chinese_sha256": "92625b5243d98d74dccd4b2a86897ba6177a3013e15f356c350f8dfa7feb4624",
-      "english_sha256": "bf23cc3e0c4c594fd734466deb42f28b4f6ee0827fa693627cefc1486c5427a9"
+      "reviewed": "2026-12-17",
+      "chinese_sha256": "377be1b681b91813b588aef4b45bbeb967c4f914436c24f4a2dc2725de1c7717",
+      "english_sha256": "56b955f6251f40b323a52b28595747448c3a4e0bc24424fdaa0b66e9abb774b0"
     },
     {
       "chinese": "reference/h3-policy.md",

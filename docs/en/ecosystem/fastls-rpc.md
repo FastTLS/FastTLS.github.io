@@ -1,6 +1,8 @@
 # fastls-rpc
 
-Current **v0.3.3** pins Go **v0.2.1**, profile **v0.1.1**, ftransport **v0.1.2** and imitate **v0.1.3**. Explicit chrome158, edge158 and firefox160 select the updated Windows profiles. Policy, audit and shutdown contracts remain unchanged.
+> Published v0.3.4: downloaded archives, signed source, module identities and actual installation have been verified. See [release notes](../releases/index.md).
+
+Current **v0.3.4** pins Go **v0.2.1**, profile **v0.1.1**, ftransport **v0.1.2** and imitate **v0.1.4**. Explicit chrome159, edge159 and firefox162 select the updated Windows profiles. Policy, audit and shutdown contracts remain unchanged.
 
 
 ## Service 0.1.2: destination policy and upgrade
@@ -107,7 +109,7 @@ These services are not full browsers, VPNs, arbitrary protocol forwarders, or gu
 
 ---
 
-Source: [FastTLS/fastls-rpc · README.md](https://github.com/FastTLS/fastls-rpc/blob/7feeade92f2033ed8bb6cbb45c82e117b49ffdb7/README.md). Reviewed 2026-10-27.
+Source: [FastTLS/fastls-rpc · README.md](https://github.com/FastTLS/fastls-rpc/blob/915f56728051da9e91c8e61d36ba1ff4271264eb/README.md). Reviewed 2026-12-17.
 
 ## Upgrading to v0.1.1 (historical)
 

@@ -1,6 +1,8 @@
 # fastls-fetch
 
-当前版本 **v0.3.2** 固定 Go **v0.2.1**、profile **v0.1.1**、ftransport **v0.1.2** 和 imitate **v0.1.3**。显式 chrome158、edge158、firefox160 可选择新 Windows 配置，地址策略、审计和停机契约保持。
+> 已发布 v0.3.3：已核对下载归档、签名来源、模块身份与实际安装，见[发行说明](../releases/index.md)。
+
+当前版本 **v0.3.3** 固定 Go **v0.2.1**、profile **v0.1.1**、ftransport **v0.1.2** 和 imitate **v0.1.4**。显式 chrome159、edge159、firefox162 可选择新 Windows 配置，地址策略、审计和停机契约保持。
 
 
 ## 服务 0.1.2：地址策略与升级
@@ -17,7 +19,7 @@ Fetch、JSON-RPC 与 gRPC 保持 `address_denied` 结果封装；MITM 在 CONNEC
 
 基于 HTTP 的 FastTLS Fetch 服务。它把 URL、请求头、Cookie、代理和 TLS 指纹配置转换为一次服务端 HTTP 请求，并以统一 JSON 结构返回结果。
 
-> 当前状态：`v0.3.2` 正式版。正式产物只在 GitHub Releases 发布；PyPI、npm、容器仓库等渠道不在发布范围内。
+> 当前状态：`v0.3.3` 正式版。正式产物只在 GitHub Releases 发布；PyPI、npm、容器仓库等渠道不在发布范围内。
 
 [使用文档](https://fasttls.github.io/ecosystem/) · [下载发布包](https://github.com/FastTLS/fastls-fetch/releases)
 
@@ -150,7 +152,7 @@ FastTLS 自有代码采用 [Apache-2.0](https://github.com/FastTLS/fastls-fetch/
 
 ---
 
-来源：[FastTLS/fastls-fetch · README.md](https://github.com/FastTLS/fastls-fetch/blob/c6e3ec88119978e7de32141defef45f32198866a/README.md)。核对日期：2026-10-27；文档来源提交 `c6e3ec881199`。高级能力以实际安装版本为准。
+来源：[FastTLS/fastls-fetch · README.md](https://github.com/FastTLS/fastls-fetch/blob/1005cf65269babce736cc0156a3700a9dae15349/README.md)。核对日期：2026-12-17；文档来源提交 `1005cf65269b`。高级能力以实际安装版本为准。
 
 ## v0.1.1 升级说明（历史）
 

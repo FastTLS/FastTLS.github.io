@@ -1,6 +1,8 @@
 # fastls-rpc
 
-当前版本 **v0.3.3** 固定 Go **v0.2.1**、profile **v0.1.1**、ftransport **v0.1.2** 和 imitate **v0.1.3**。显式 chrome158、edge158、firefox160 可选择新 Windows 配置，地址策略、审计和停机契约保持。
+> 已发布 v0.3.4：已核对下载归档、签名来源、模块身份与实际安装，见[发行说明](../releases/index.md)。
+
+当前版本 **v0.3.4** 固定 Go **v0.2.1**、profile **v0.1.1**、ftransport **v0.1.2** 和 imitate **v0.1.4**。显式 chrome159、edge159、firefox162 可选择新 Windows 配置，地址策略、审计和停机契约保持。
 
 
 ## 服务 0.1.2：地址策略与升级
@@ -17,7 +19,7 @@ Fetch、JSON-RPC 与 gRPC 保持 `address_denied` 结果封装；MITM 在 CONNEC
 
 FastTLS 的 RPC 服务集合，同一仓库提供 JSON-RPC 2.0 和 gRPC 两种接入方式。两种服务共享相同的浏览器/JA3/JA4R 指纹解析，并通过 `fastls` + `ftransport` 发起请求。
 
-> 当前状态：`v0.3.3` 正式版。正式产物只在 GitHub Releases 发布；其他软件包、镜像和应用商店不在发布范围内。
+> 当前状态：`v0.3.4` 正式版。正式产物只在 GitHub Releases 发布；其他软件包、镜像和应用商店不在发布范围内。
 
 [使用文档](https://fasttls.github.io/ecosystem/) · [下载发布包](https://github.com/FastTLS/fastls-rpc/releases)
 
@@ -150,7 +152,7 @@ FastTLS 自有代码采用 [Apache-2.0](https://github.com/FastTLS/fastls-rpc/bl
 
 ---
 
-来源：[FastTLS/fastls-rpc · README.md](https://github.com/FastTLS/fastls-rpc/blob/7feeade92f2033ed8bb6cbb45c82e117b49ffdb7/README.md)。核对日期：2026-10-27；文档来源提交 `7feeade92f20`。高级能力以实际安装版本为准。
+来源：[FastTLS/fastls-rpc · README.md](https://github.com/FastTLS/fastls-rpc/blob/915f56728051da9e91c8e61d36ba1ff4271264eb/README.md)。核对日期：2026-12-17；文档来源提交 `915f56728051`。高级能力以实际安装版本为准。
 
 ## v0.1.1 升级说明（历史）
 

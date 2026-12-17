@@ -1,14 +1,14 @@
 # Fastls Node.js SDK
 
-Python **0.7.3** / Node **0.16.3** 内置 imitate **v0.1.3**；使用显式 selector 选择已验证的 Windows Chrome／Edge 158 和 Firefox 160，见[维护与交付说明](../reference/browser-profiles.md)。
+Python **0.7.4** / Node **0.16.4** 内置 imitate **v0.1.4**；使用显式 selector 选择已验证的 Windows Chrome／Edge 159 和 Firefox 162，见[维护与交付说明](../reference/browser-profiles.md)。
 
-当前安装示例使用正式版 0.16.3，包含 imitate v0.1.3 的 Windows 浏览器配置；状态见[发行说明](../releases/index.md)。
+当前安装示例使用正式版 0.16.4，包含 imitate v0.1.4 的 Windows 浏览器配置；状态见[发行说明](../releases/index.md)。
 
 Python 0.7.0 / Node 0.16.0 新增七项强类型 H3 配置、能力查询和有效快照，固定 Go v0.2.0；需显式 H3，配置只在 Session 创建时设置，不能逐请求改写。旧库缺 `http3_config_v1` 时在分配前拒绝。示例和值域见 [H3 配置](../reference/h3-policy.md)。
 
 Python 0.7.0 / Node 0.16.0 支持显式 H3 与可信 Session 地址策略组合，需原生 `http3_address_policy_v1`；旧库在分配资源前拒绝。见 [H3 地址策略](../reference/h3-policy.md)。
 
-Node.js 22+ 的 Fastls C ABI v1 绑定，提供 Promise API、TypeScript 声明、ESM 和 CommonJS 入口。本文对应 **0.16.3**。
+Node.js 22+ 的 Fastls C ABI v1 绑定，提供 Promise API、TypeScript 声明、ESM 和 CommonJS 入口。本文对应 **0.16.4**。
 
 支持 HTTP/1.1、HTTP/2、流式上传下载、双工、SSE、WebSocket、会话 Cookie 和 HTTP/HTTPS/SOCKS 代理。网络请求由 Go 执行，通过 Koffi 在当前 Node 进程中调用；使用者无需 Python 或 RPC 服务。
 
@@ -24,7 +24,7 @@ Node.js 22+ 的 Fastls C ABI v1 绑定，提供 Promise API、TypeScript 声明�
 安装指定版本：
 
 ```sh
-npm install @fastls/fastls@0.16.3
+npm install @fastls/fastls@0.16.4
 ```
 
 主包通过同版本的可选依赖自动安装当前平台的 Fastls 原生库。保留 optional dependencies；支持 Windows x64、Linux glibc x64/arm64、macOS x64/arm64。Linux musl 和其它架构没有内置包。具体系统最低版本见原生包的 `native/manifest.json`。
@@ -342,6 +342,10 @@ npm run test:quick先运行类型、清单及WS/原生用例；test:ws针对25�
 
 0.11.0 SDK 使用不含 Cookie 的原生传输上下文，并在 JavaScript 中完成 Cookie 选择及响应更新。旧原生 Cookie 能力只为历史客户端保留。npm run test:compat 验证当前完整库的收发、显式头和失败握手。
 
+## 资源验收范围
+
+本次最终 main `adb7847` 的 [Linux通用资源任务](https://github.com/FastTLS/fastls-ffi/actions/runs/50007174019/job/154150635984)使用 Node **24.22.3** 的默认堆配置；测试命令显式启用 `--expose-gc`，没有 `--max-semi-space-size` 或 `--max-old-space-size` 等堆限制，其余标准测试参数保持原场景。在 **300.089628秒、53,690次请求**的原场景中，RSS恢复增量 **90,681,344字节**低于原 **100,663,296字节（96MiB）**门槛，峰值增量 **94,609,408字节**低于原 **134,217,728字节（128MiB）**门槛；Go heap峰值增量 **6,701,056字节**，FD和goroutine增量均为 **0**，任务通过。原生输入与源码绑定已核对；该结果只适用于记录的Linux场景与实际输入，不外推任意负载。11月22日默认VM失败与受控参数通过的历史结果仍保留；其它平台检查和正式包装分别核对。
+
 ## 原生就绪通知
 
 默认使用`notifications: 'auto'`：新库带session_notifications能力且符号完整时启用，缺少通知能力时轮询，但库仍须满足 transport_context_v1 等 SDK 基础能力。`required`缺少能力时在创建原生会话前报错；`poll`显式使用原调度器。
@@ -395,7 +399,7 @@ JavaScript无法强行中断任意Promise：取消会立即释放原生请求，
 
 ---
 
-来源：[FastTLS/fastls-ffi · node/README.md](https://github.com/FastTLS/fastls-ffi/blob/84a568d35f4680eb7b8b5425d898d33c8eaecf2f/node/README.md)。核对日期：2026-10-30。
+来源：[FastTLS/fastls-ffi · node/README.md](https://github.com/FastTLS/fastls-ffi/blob/a4f2055efa58369a107eaf48b4259ee9dc3c17b2/node/README.md)。核对日期：2026-12-17。
 
 ## 会话能力与显式 HTTP/3
 
